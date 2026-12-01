@@ -34,5 +34,4 @@ The project uses four datasets:
 - Screenshots/ – Project screenshots
 - Project_Report.pdf – Final project report
 
-## Author
-Arpita Singh
+
